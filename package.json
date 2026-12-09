@@ -1,0 +1,8 @@
+{
+  "name": "car-engine-option",
+  "private": true,
+  "description": "Petrol vs CNG car cost calculator",
+  "scripts": {
+    "test": "node --test"
+  }
+}
